@@ -19,6 +19,8 @@ navigation:
       url: "/blog/"
     - title: "Snippets"
       url: "/snippets/"
+    - title: "Now"
+      url: "/now/"
     - title: "About"
       url: "/about/"
 
