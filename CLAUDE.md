@@ -20,7 +20,7 @@ There are no tests or linter. To verify a change, run `swift run Site build` and
 
 ## Deployment
 
-`.github/workflows/deploy.yml` runs `swift run -c release Site build` on **Linux** (ubuntu, Swift 6.2) for every push to `main` and publishes `_Site/` to GitHub Pages. Pushing to main deploys to the live site. CI runs on Linux, which is case-sensitive, so file names have to match exactly. For example, the home page has to be `Content/Pages/home.md` (lowercase) with a non-empty `slug`, or SiteKit won't load it in CI.
+`.github/workflows/deploy.yml` runs `swift run -c release Site build` on **Linux** (ubuntu-24.04, Swift 6.4) for every push to `main` and publishes `_Site/` to GitHub Pages. Pushing to main deploys to the live site. CI runs on Linux, which is case-sensitive, so file names have to match exactly. For example, the home page has to be `Content/Pages/home.md` (lowercase) with a non-empty `slug`, or SiteKit won't load it in CI.
 
 ## Architecture
 
