@@ -20,7 +20,7 @@ There are no tests or linter. To verify a change, run `swift run Site build` and
 
 ## Deployment
 
-`.github/workflows/deploy.yml` runs `swift run -c release Site build` on **Linux** (the official `swift:6.4-noble` Docker image) for every push to `main` and publishes `_Site/` to GitHub Pages. Pushing to main deploys to the live site. CI runs on Linux, which is case-sensitive, so file names have to match exactly. For example, the home page has to be `Content/Pages/home.md` (lowercase) with a non-empty `slug`, or SiteKit won't load it in CI.
+`.github/workflows/deploy.yml` runs `swift run -c release Site build` on **Linux** (the official `swift:6.4-noble` Docker image) for every push to `main` and publishes `_Site/` to GitHub Pages. Pushing to main deploys to the live site. CI runs on Linux, which is case-sensitive, so file names have to match exactly. `Package.resolved` is committed so CI builds the exact dependency versions tested locally. To update dependencies, run `swift package update`, check that `swift run Site build` still succeeds, and commit the new `Package.resolved`. For example, the home page has to be `Content/Pages/home.md` (lowercase) with a non-empty `slug`, or SiteKit won't load it in CI.
 
 ## Architecture
 
