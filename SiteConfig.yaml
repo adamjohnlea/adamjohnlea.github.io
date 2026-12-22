@@ -1,4 +1,5 @@
 name: "Adam Lea"
+description: "Adam Lea builds apps and tools with Swift, PHP, and Python, with AI as a collaborator. Devlogs, code snippets, and notes from learning in the open."
 baseURL: "https://adamjohnlea.github.io"
 outputDirectory: "_Site"
 contentDirectory: "Content"
@@ -29,28 +30,24 @@ sections:
     slug: "blog"
     contentDirectory: "Blog"
     urlPrefix: "blog"
-    rssTitle: "My Dev Blog"
-    rssDescription: "Articles on development, apps, and more"
-    # Optional – see blog blueprint for category options
-    categories:
-      - name: "Developer"
-        slug: "developer"
-      - name: "Personal"
-        slug: "personal"
+    # No categories: blogURLPrefix disables category listing pages, so any declared
+    # category would only add sitemap URLs that 404. Use tags to group posts instead.
 
   - name: "Snippets"
     slug: "snippets"
     contentDirectory: "Snippets"
     urlPrefix: "snippets"
     style: "short"
-    rssTitle: "Code Snippets"
-    rssDescription: "Quick code tips and examples"
-    # Optional – see snippets blueprint for topic options
+    # Snippets are grouped under these headings by tag; untagged ones land in "Other".
     topics:
-      - title: "SwiftUI"
-        tags: [swiftui, animation, navigation]
       - title: "Swift"
-        tags: [swift, concurrency, generics]
+        tags: [swift, swiftui, concurrency, xcode]
+      - title: "Web"
+        tags: [web, php, javascript, css, html]
+      - title: "Python"
+        tags: [python]
+      - title: "AI tools"
+        tags: [ai-tools, ai, claude, llm]
 
 homePage:
   title: "Adam Lea"
