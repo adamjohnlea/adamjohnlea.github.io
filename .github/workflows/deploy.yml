@@ -16,18 +16,15 @@ concurrency:
 
 jobs:
   deploy:
-    runs-on: ubuntu-24.04  # setup-swift@v2 does not support Ubuntu 26.04 yet
+    runs-on: ubuntu-latest
+    # Official Swift image: matches the local toolchain without setup-swift.
+    container: swift:6.4-noble
     timeout-minutes: 20
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-
-      - name: Setup Swift
-        uses: swift-actions/setup-swift@v2
-        with:
-          swift-version: "6.4"
 
       - name: Build site
         run: swift run -c release Site build
